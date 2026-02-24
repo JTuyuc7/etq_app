@@ -41,6 +41,8 @@ dependencies:
   geocoding:
   flutter_easyloading:
   go_router:
+  json_annotation:
+  flutter_riverpod:
 
 
 dev_dependencies:
@@ -53,6 +55,11 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^5.0.0
+  custom_lint:
+  riverpod_lint:
+  build_runner:
+  freezed:
+  json_serializable:
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
